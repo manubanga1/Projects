@@ -183,6 +183,6 @@ Distributed under the MIT License. See [LICENSE](https://github.com/shsarv/Machi
 
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/shsarv"><img src="https://avatars2.githubusercontent.com/u/55739302?s=400&u=1e7714cb1cbe3437a527a877486c94611f0e7ab0&v=4" width="100px;" alt=""/><br /><sub><b>Manu Banga</b></sub></a><img 
+    <td align="center"><a href="https://github.com/manubanga1"><br /><sub><b>Manu Banga</b></sub></a> 
    <tr>
   <table>
